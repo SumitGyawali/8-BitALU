@@ -23,7 +23,7 @@ A modular 8-bit Arithmetic Logic Unit (ALU) implemented in Verilog HDL supportin
 | `3'b000` | `ADD` | `result = a + b` |
 | `3'b001` | `SUB` | `result = a - b` (two's complement: `a + ~b + 1`) |
 | `3'b010` | `AND` | `result = a & b` |
-| `3'b011` | `OR`  | `result = a | b` |
+| `3'b011` | `OR`  | `result = a or b` |
 | `3'b100` | `NOT` | `result = ~a` |
 | `3'b101` | `XOR` | `result = a ^ b` |
 
